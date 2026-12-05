@@ -66,7 +66,7 @@ At **Ecoplug Energy India Limited** I work on a nationwide **EV charging managem
 
 <br/>
 
-<!-- ═══════════════EXPERIENCE ═══════════════ -->
+<!-- ═══════════════EXPERIENCE═══════════════ -->
 ## 💼 Experience
 
 | Role | Company | Period |
