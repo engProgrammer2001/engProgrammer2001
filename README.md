@@ -1,4 +1,4 @@
-<!--═══════════════HEADER LINE ═══════════════-->
+<!--═══════════════HEADER LINE═══════════════-->
 <div align="center">
 
 <img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Senior%20Software%20Engineer%20%C2%B7%20Full%20Stack%20(MERN)%20%C2%B7%20EV%20Charging%20Tech&descAlignY=58&descSize=18&descColor=c9b8ff" />
@@ -15,7 +15,7 @@
 <img alt="Status" src="https://img.shields.io/badge/Open%20to%20Work-Yes-22c55e?style=for-the-badge" />
 
 <br/><br/>
-<!--═══════════════TEXT SECTION FOR HEADERS═══════════════-->
+<!--═══════════════TEXT SECTION FOR HEADERS ═══════════════-->
 <a href="https://ashokkumarkushwaha.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=netlify&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/ashok-kumar-kushwaha-1305b5224/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:ashok.kushwaha81033@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
