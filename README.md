@@ -140,7 +140,7 @@ const ashok = {
 
 <br/><br/>
 
-<img alt="Activity graph" width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=engprogrammer2001&bg_color=0d1117&color=2dd4bf&line=14b8a6&point=f59e0b&area=true&area_color=0f766e&hide_border=true" />
+<img alt="Contribution chart" width="95%" src="https://ghchart.rshah.org/14b8a6/engprogrammer2001" />
 
 </div>
 
