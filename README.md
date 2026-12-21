@@ -1,4 +1,4 @@
-<!--═══════════════ HEADER ═══════════════-->
+<!--═══════════════HEADER═══════════════-->
 <div align="center">
 
 <img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:134e4a&height=280&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=50&fontColor=f8fafc&fontAlignY=40&desc=Senior%20Software%20Engineer%20%C2%B7%20Full%20Stack%20(MERN)%20%C2%B7%20EV%20Charging%20Tech&descAlignY=60&descSize=17&descColor=fcd34d" />
