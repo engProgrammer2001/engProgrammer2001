@@ -1,10 +1,13 @@
 <!--═══════════════ HEADER ═══════════════-->
 <div align="center">
 
-<img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:134e4a&height=280&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=50&fontColor=f8fafc&fontAlignY=40&desc=Senior%20Software%20Engineer%20%C2%B7%20Full%20Stack%20(MERN)%20%C2%B7%20EV%20Charging%20Tech&descAlignY=60&descSize=17&descColor=fcd34d" />
+<img width="100%" alt="Ashok Kumar Kushwaha, Senior Software Engineer and MERN Stack Developer" src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:134e4a&height=280&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=50&fontColor=f8fafc&fontAlignY=40&desc=Senior%20Software%20Engineer%20%C2%B7%20Full%20Stack%20(MERN)%20%C2%B7%20EV%20Charging%20Tech&descAlignY=60&descSize=17&descColor=fcd34d" />
+
+<h1>Ashok Kumar Kushwaha</h1>
+<p><b>Senior Software Engineer | MERN Stack & React Native Developer | EV Charging (OCPI/OCPP)</b></p>
 
 <a href="https://ashokkumarkushwaha.netlify.app/">
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=3%2B+years+building+production+web+%26+mobile+apps;MERN+%C2%B7+React+Native+%C2%B7+WebSockets+%C2%B7+AWS;OCPI+%2F+OCPP+EV+charging+integrations;Open+to+freelance+%26+remote+opportunities" />
+  <img alt="MERN, React Native, WebSocket, AWS and OCPI/OCPP developer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=3%2B+years+building+production+web+%26+mobile+apps;MERN+%C2%B7+React+Native+%C2%B7+WebSockets+%C2%B7+AWS;OCPI+%2F+OCPP+EV+charging+integrations;Open+to+freelance+%26+remote+opportunities" />
 </a>
 
 <br/>
@@ -85,15 +88,15 @@ Currently I work on a nationwide **EV charging management system**, including **
 
 **Frontend & Mobile**
 
-<img alt="Frontend" src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,mui&perline=10&theme=dark" />
+<img alt="React, Next.js, JavaScript, HTML, CSS, Tailwind CSS, Material UI" src="https://skillicons.dev/icons?i=react,nextjs,js,html,css,tailwind,mui&perline=10&theme=dark" />
 
 **Backend & Databases**
 
-<img alt="Backend" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis&perline=10&theme=dark" />
+<img alt="Node.js, Express.js, MongoDB, MySQL, Redis" src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis&perline=10&theme=dark" />
 
 **Cloud, DevOps & Tools**
 
-<img alt="Tools" src="https://skillicons.dev/icons?i=aws,cloudflare,vercel,netlify,git,github,postman,vscode&perline=10&theme=dark" />
+<img alt="AWS, Cloudflare, Vercel, Netlify, Git, GitHub, Postman, VS Code" src="https://skillicons.dev/icons?i=aws,cloudflare,vercel,netlify,git,github,postman,vscode&perline=10&theme=dark" />
 
 </div>
 
