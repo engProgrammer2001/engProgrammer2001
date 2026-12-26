@@ -1,13 +1,13 @@
 <!--═══════════════ HEADER ═══════════════-->
 <div align="center">
 
-<img width="100%" alt="Ashok Kumar Kushwaha, Senior Software Engineer and MERN Stack Developer" src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:134e4a&height=280&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=50&fontColor=f8fafc&fontAlignY=40&desc=Senior%20Software%20Engineer%20%C2%B7%20Full%20Stack%20(MERN)%20%C2%B7%20EV%20Charging%20Tech&descAlignY=60&descSize=17&descColor=fcd34d" />
+<img width="100%" alt="Ashok Kumar Kushwaha, EV Charging Software, CSMS and CMS Developer" src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:134e4a&height=280&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=50&fontColor=f8fafc&fontAlignY=40&desc=EV%20Charging%20Software%20%C2%B7%20CSMS%20%C2%B7%20CMS%20%C2%B7%20OCPP%20%2F%20OCPI&descAlignY=60&descSize=17&descColor=fcd34d" />
 
 <h1>Ashok Kumar Kushwaha</h1>
-<p><b>Senior Software Engineer | MERN Stack & React Native Developer | EV Charging (OCPI/OCPP)</b></p>
+<p><b>EV Charging Software Developer | CSMS & EV Charging CMS | OCPP / OCPI | MERN & React Native</b></p>
 
 <a href="https://ashokkumarkushwaha.netlify.app/">
-  <img alt="MERN, React Native, WebSocket, AWS and OCPI/OCPP developer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=3%2B+years+building+production+web+%26+mobile+apps;MERN+%C2%B7+React+Native+%C2%B7+WebSockets+%C2%B7+AWS;OCPI+%2F+OCPP+EV+charging+integrations;Open+to+freelance+%26+remote+opportunities" />
+  <img alt="MERN, React Native, WebSocket, AWS and OCPI/OCPP developer" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=2DD4BF&center=true&vCenter=true&width=700&height=45&lines=EV+Charging+Software+Developer;CSMS+%26+EV+Charging+CMS+development;OCPP+%2F+OCPI+integrations;MERN+%C2%B7+React+Native+%C2%B7+WebSockets+%C2%B7+AWS;Open+to+freelance+%26+remote+opportunities" />
 </a>
 
 <br/>
@@ -30,22 +30,22 @@
 <!--═══════════════ ABOUT ═══════════════-->
 ## ◢ About Me
 
-Full-stack engineer with **3+ years** of experience building and deploying production web and mobile applications on the **MERN stack**. I design scalable backend APIs, role-based authentication systems and real-time features, with a focus on clean architecture, performance and secure, maintainable code.
+Senior Software Engineer with **3+ years** of experience building production web and mobile applications, now focused on **EV charging software**.
 
-Currently I work on a nationwide **EV charging management system**, including **OCPI/OCPP** protocol integrations between charging stations and the central system.
+I work on a nationwide **CSMS (Charging Station Management System)**, also called an **EV charging CMS**: backend APIs, **OCPP/OCPI** integrations, live charging session monitoring, and session and tariff data, built with the **MERN stack**.
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>💼 Current Role</h3>
-      <p><b>Senior Software Engineer</b><br/>Building EV charging platforms at scale</p>
+      <p><b>Senior Software Engineer</b><br/>Building CSMS / EV charging CMS software</p>
     </td>
     <td width="50%" valign="top">
       <h3>🎯 Focus Areas</h3>
       <p>
-        <img alt="EV Charging Platforms" src="https://img.shields.io/badge/EV_Charging_Platforms-0f766e?style=flat-square" />
+        <img alt="CSMS and EV Charging CMS" src="https://img.shields.io/badge/CSMS_%2F_CMS-0f766e?style=flat-square" />
         <img alt="OCPI and OCPP" src="https://img.shields.io/badge/OCPI_%2F_OCPP-0f766e?style=flat-square" />
-        <img alt="Real-time Systems" src="https://img.shields.io/badge/Real--time_Systems-0f766e?style=flat-square" />
+        <img alt="EV Charging Software" src="https://img.shields.io/badge/Charging_Software-0f766e?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -158,7 +158,7 @@ Currently I work on a nationwide **EV charging management system**, including **
 
 | Project | Stack | Highlights |
 |:--|:--|:--|
-| ⚡ **EV Charging Station Management System** | MERN · WebSocket · AWS | Station, booking and payment management, real-time slot availability, Google Maps tracking |
+| ⚡ **EV Charging CSMS / CMS** | MERN · WebSocket · AWS | Station, booking and payment management, real-time slot availability, Google Maps tracking |
 | 📱 **EV Charging Mobile App** (Android / iOS) | React Native · Google Maps API · JWT | Find, book and manage charging stations; booking history, wallet and live charging status |
 | 📊 **Lead Management System Portal** | MERN · WebSocket · RBAC | Lead tracking and assignment, real-time status updates, automated follow-up reminders |
 
