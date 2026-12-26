@@ -1,4 +1,4 @@
-<!--═══════════════HEADER ═══════════════-->
+<!--═══════════════ HEADER ═══════════════-->
 <div align="center">
 
 <img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:134e4a&height=280&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=50&fontColor=f8fafc&fontAlignY=40&desc=Senior%20Software%20Engineer%20%C2%B7%20Full%20Stack%20(MERN)%20%C2%B7%20EV%20Charging%20Tech&descAlignY=60&descSize=17&descColor=fcd34d" />
@@ -24,23 +24,57 @@
 
 <br/>
 
-<!--═══════════════ ABOUT═══════════════-->
+<!--═══════════════ ABOUT ═══════════════-->
 ## ◢ About Me
 
 Full-stack engineer with **3+ years** of experience building and deploying production web and mobile applications on the **MERN stack**. I design scalable backend APIs, role-based authentication systems and real-time features, with a focus on clean architecture, performance and secure, maintainable code.
 
 Currently I work on a nationwide **EV charging management system**, including **OCPI/OCPP** protocol integrations between charging stations and the central system.
 
-```js
-const ashok = {
-  role:       "Senior Software Engineer",
-  focus:      ["EV charging platforms", "OCPI / OCPP", "Real-time systems"],
-  learning:   ["System Design", "Docker", "Microservices"],
-  openTo:     ["Freelance projects", "Collaborations", "Remote roles"],
-  offScreen:  "Chess & late-night debugging ♟️",
-  basedIn:    "Alwar, Rajasthan, India 🇮🇳",
-};
-```
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 Current Role</h3>
+      <p><b>Senior Software Engineer</b><br/>Building EV charging platforms at scale</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 Focus Areas</h3>
+      <p>
+        <img alt="EV Charging Platforms" src="https://img.shields.io/badge/EV_Charging_Platforms-0f766e?style=flat-square" />
+        <img alt="OCPI and OCPP" src="https://img.shields.io/badge/OCPI_%2F_OCPP-0f766e?style=flat-square" />
+        <img alt="Real-time Systems" src="https://img.shields.io/badge/Real--time_Systems-0f766e?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌱 Currently Learning</h3>
+      <p>
+        <img alt="System Design" src="https://img.shields.io/badge/System_Design-134e4a?style=flat-square" />
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-134e4a?style=flat-square&logo=docker&logoColor=white" />
+        <img alt="Microservices" src="https://img.shields.io/badge/Microservices-134e4a?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 Open To</h3>
+      <p>
+        <img alt="Freelance Projects" src="https://img.shields.io/badge/Freelance_Projects-b45309?style=flat-square" />
+        <img alt="Collaborations" src="https://img.shields.io/badge/Collaborations-b45309?style=flat-square" />
+        <img alt="Remote Roles" src="https://img.shields.io/badge/Remote_Roles-b45309?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📍 Based In</h3>
+      <p>Alwar, Rajasthan, India 🇮🇳</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>♟️ Off Screen</h3>
+      <p>Chess and late-night debugging</p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
