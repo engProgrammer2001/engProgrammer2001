@@ -1,4 +1,4 @@
-<!--═══════════════ HEADER═══════════════-->
+<!--═══════════════HEADER═══════════════-->
 <div align="center">
 
 <img width="100%" alt="Ashok Kumar Kushwaha, EV Charging Software, CSMS and CMS Developer" src="https://capsule-render.vercel.app/api?type=venom&color=0:042f2e,50:0f766e,100:134e4a&height=280&section=header&text=Ashok%20Kumar%20Kushwaha&fontSize=50&fontColor=f8fafc&fontAlignY=40&desc=EV%20Charging%20Software%20%C2%B7%20CSMS%20%C2%B7%20CMS%20%C2%B7%20OCPP%20%2F%20OCPI&descAlignY=60&descSize=17&descColor=fcd34d" />
@@ -27,7 +27,7 @@
 
 <br/>
 
-<!--═══════════════ ABOUT ═══════════════-->
+<!--═══════════════ABOUT═══════════════-->
 ## ◢ About Me
 
 Senior Software Engineer with **3+ years** of experience building production web and mobile applications, now focused on **EV charging software**.
