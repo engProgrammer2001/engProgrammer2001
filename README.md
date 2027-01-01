@@ -27,7 +27,7 @@
 
 <br/>
 
-<!--═══════════════ABOUT═══════════════-->
+<!--═══════════════ ABOUT ═══════════════-->
 ## ◢ About Me
 
 Senior Software Engineer with **3+ years** of experience building production web and mobile applications, now focused on **EV charging software**.
